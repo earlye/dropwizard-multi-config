@@ -23,9 +23,13 @@
     <developerConnection>scm:git:git@github.com:earlye/dropwizard-multi-config.git</developerConnection>
   </scm>
 
+  <issueManagement>
+    <system>GitHub Issues</system>
+    <url>https://github.com/earlye/dropwizard-multi-config/issues</url>
+  </issueManagement>
+
   <developers>
     <developer>
-      <email>earlye@gmail.com</email>
       <name>Early Ehlinger</name>
       <url>https://github.com/earlye</url>
       <id>earlye</id>

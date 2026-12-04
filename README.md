@@ -194,3 +194,10 @@ logging:
 Of note here are that our override file was able to change the port
 on applicationConnector[0], add applicationConnector[1], and add 
 org.thenewentity: DEBUG to logging.loggers.
+
+# Reporting bugs
+
+Please report bugs and request features by opening an issue at
+https://github.com/earlye/dropwizard-multi-config/issues. Include the
+version you are using and, if you can, the yaml files that reproduce
+the problem.
